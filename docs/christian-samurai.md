@@ -13,7 +13,7 @@ As Christians, we are called to be both servants and warriors for Jesus Christ. 
 [Buy from Amazon](http://www.amazon.com/gp/product/0977223469/ref=as\_li\_tl?ie=UTF8&amp;camp=1789&amp;creative=390957&amp;creativeASIN=0977223469&amp;linkCode=as2&amp;tag=eternalrevolt-20&amp;linkId=6JIX6ZYZND6BPGIK)
 
 
-Christian Samurai related posts are posted on [Eternal Revolution blog](http://eternalrevolution.com/category/christian-samurai/). 
+Christian Samurai related posts are posted on [Eternal Revolution blog](/categories/#christian-samurai). 
 
 ## **Praise for *The Way of The Christian Samurai***
 
