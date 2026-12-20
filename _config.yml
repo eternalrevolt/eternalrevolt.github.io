@@ -1,3 +1,78 @@
-theme: jekyll-theme-minimal
+# Site settings
+remote_theme: mmistakes/minimal-mistakes
+minimal_mistakes_skin: default # options: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+
+locale: en-US
 title: Eternal Revolution
+title_separator: "|"
+subtitle: ""
+name: Paul Nowak
 description: New version of the Eternal Revolution site.
+url: https://eternalrevolt.github.io
+baseurl: ""
+repository: eternalrevolt/eternalrevolt.github.io
+search: true
+
+# Author sidebar
+author:
+  name: Paul Nowak
+  bio: ""
+  links:
+    - label: Email
+      icon: fas fa-fw fa-envelope-square
+      url: mailto:wordsmith@eternalrevolution.com
+
+footer:
+  links:
+    - label: RSS
+      icon: fas fa-fw fa-rss-square
+      url: /feed.xml
+
+# Reading
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+
+markdown: kramdown
+permalink: /:categories/:title/
+paginate: 10
+paginate_path: /page:num/
+timezone: America/New_York
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+defaults:
+  # posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
+  # pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
