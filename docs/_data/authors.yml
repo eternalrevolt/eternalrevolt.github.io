@@ -1,0 +1,11 @@
+# Posts set `author: 'Paul Nowak'`, so the sidebar looks the author up by that name.
+"Paul Nowak":
+  name: "Paul Nowak"
+  bio: "Writings on Christianity, G.K. Chesterton, and Eternal Revolution."
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:wordsmith@eternalrevolution.com"
+    - label: "Books"
+      icon: "fas fa-fw fa-book"
+      url: "/books-paul-nowak.html"

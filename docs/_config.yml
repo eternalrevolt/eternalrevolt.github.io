@@ -23,14 +23,66 @@ email: wordsmith@eternalrevolution.com
 description: >- # this means to ignore newlines until "baseurl:"
   Writings of author Paul Nowak on Christianity, G.K. Chesterton, and Eternal Revolution. 
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+# url set below # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
 #github_username:  jekyll
 
+url: "https://eternalrevolution.com"
+
 # Build settings
-theme: minima
+remote_theme: mmistakes/minimal-mistakes
+minimal_mistakes_skin: "default" # air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+locale: "en-US"
+search: true
+paginate: 10
+paginate_path: /page:num/
+timezone: America/New_York
+
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-include-cache
+
+author:
+  name: "Paul Nowak"
+  bio: "Writings on Christianity, G.K. Chesterton, and Eternal Revolution."
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:wordsmith@eternalrevolution.com"
+    - label: "Books"
+      icon: "fas fa-fw fa-book"
+      url: "/books-paul-nowak.html"
+
+footer:
+  links:
+    - label: "RSS"
+      icon: "fas fa-fw fa-rss-square"
+      url: "/feed.xml"
+
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      author_profile: true
 
 # Exclude from processing.
 # The following items will not be processed, by default.
@@ -40,7 +92,13 @@ plugins:
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
-# exclude:
+include:
+  - _pages
+exclude:
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+# original list:
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/

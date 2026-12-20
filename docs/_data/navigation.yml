@@ -1,0 +1,13 @@
+main:
+  - title: "About"
+    url: /about/
+  - title: "Books"
+    url: /books-paul-nowak.html
+  - title: "Christian Samurai"
+    url: /christian-samurai.html
+  - title: "The Eternal Revolution"
+    url: /eternal-revolution-book.html
+  - title: "Archive"
+    url: /year-archive/
+  - title: "Topics"
+    url: /categories/

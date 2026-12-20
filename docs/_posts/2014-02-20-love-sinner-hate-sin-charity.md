@@ -6,6 +6,7 @@ author: 'Paul Nowak'
 layout: post
 guid: 'http://eternalrevolution.com/?p=82'
 permalink: /love-sinner-hate-sin-charity/
+---
 
 
 A graphic recently came up on facebook with a quote from Christian comedian Mark Lowry.
